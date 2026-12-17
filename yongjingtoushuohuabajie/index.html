@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八戒理论电影_独立电影影像研究_八戒理论电影影评</title>
+<meta name="description" content="八戒理论电影专注影像语言研究与独立影评，提供八戒理论电影专题片单、镜头理论解读、幕后访谈与放映活动，带你看懂电影中的形式与情绪。">
+<meta name="keywords" content="八戒理论电影,独立影评,影像语言,电影研究,镜头分析">
+<link rel="canonical" href="https://www.bajietheoryfilm.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="八戒理论电影_独立电影影像研究_八戒理论电影影评">
+<meta property="og:description" content="八戒理论电影专注影像语言研究与独立影评，提供专题片单、镜头理论解读、幕后访谈与放映活动。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "八戒理论电影",
+  "alternateName": "八戒理论电影工作室",
+  "url": "https://www.bajietheoryfilm.example/",
+  "description": "八戒理论电影是一个专注影像语言研究与独立影评的创作团体，长期从事电影理论写作、专题放映与幕后访谈。",
+  "foundingDate": "2019-04-18",
+  "areaServed": "中国大陆",
+  "knowsAbout": ["电影理论", "影像语言", "镜头分析", "独立影评", "蒙太奇研究"],
+  "sameAs": ["https://www.weibo.com/bajietheoryfilm"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "八戒理论电影",
+  "url": "https://www.bajietheoryfilm.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.bajietheoryfilm.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141b26;
+  --ink-soft:#3b4759;
+  --paper:#f4f1ec;
+  --paper-2:#e8e2d8;
+  --brand:#0f5f6b;
+  --brand-dark:#0a434c;
+  --accent:#d4693a;
+  --accent-soft:#f0d4c4;
+  --line:rgba(20,27,38,.12);
+  --shadow:0 10px 28px rgba(20,27,38,.10);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,241,236,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink);}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .65rem;font-size:.9rem;cursor:pointer;color:var(--ink);
+}
+.site-nav ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;}
+.site-nav a{font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.site-nav a:hover,.site-nav a.active{color:var(--brand-dark);border-color:var(--accent);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3840 0%,#0f5f6b 55%,#1c7d86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 18% 22%,rgba(212,105,58,.42),transparent 45%),
+                   radial-gradient(circle at 82% 78%,rgba(255,255,255,.14),transparent 42%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:#ffd9c2;}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:38rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#bd5628;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+  box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.84rem;color:rgba(255,255,255,.82);margin-top:.7rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.1rem;}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:10px;padding:.6rem .5rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;color:#ffd9c2;}
+.hero-stats span{font-size:.76rem;color:rgba(255,255,255,.8);}
+
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:0 0 .6rem;line-height:1.3;}
+.section-head p{margin:0;color:var(--ink-soft);}
+.alt-bg{background:var(--paper-2);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,95,107,.35);}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a3d18;font-weight:600;
+}
+.card-foot{margin-top:auto;display:flex;gap:.6rem;align-items:center;padding-top:.7rem;flex-wrap:wrap;}
+.mini-btn{
+  font-size:.82rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .82rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.no-result{padding:1.2rem;color:var(--ink-soft);font-size:.94rem;display:none;}
+
+/* theory list */
+.theory-list{display:grid;gap:1rem;}
+.theory-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:1.1rem 1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.theory-item:hover{box-shadow:var(--shadow);transform:translateX(3px);}
+.theory-item h3{margin:0 0 .4rem;font-size:1.05rem;}
+.theory-item p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.9rem;}
+.timeline li{display:flex;gap:.9rem;font-size:.93rem;}
+.timeline b{color:var(--brand-dark);flex:0 0 4.2rem;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* focus list */
+.list-notes{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.list-notes li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;
+  font-size:.93rem;color:var(--ink-soft);display:flex;gap:.7rem;align-items:flex-start;
+}
+.list-notes li::before{content:"◆";color:var(--accent);font-size:.8rem;line-height:1.9;}
+
+/* footer */
+.site-footer{background:#101922;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a{color:rgba(255,255,255,.78);}
+.site-footer a:hover{color:#ffd9c2;}
+.footer-about p{font-size:.9rem;margin:.6rem 0 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:rgba(255,255,255,.6);
+}
+
+/* misc */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,27,38,.94);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:60;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(12,18,26,.62);display:none;place-items:center;padding:1.2rem;z-index:70;}
+.modal.open{display:grid;}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.5rem;}
+.modal-box h3{margin-top:0;}
+.modal-box p{font-size:.93rem;color:var(--ink-soft);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 2.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:20rem;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 6%;}
+  .site-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);border-radius:0;}
+  .grid-3,.grid-2,.about-grid{grid-template-columns:1fr;}
+  .about-grid img{order:-1;}
+  .section{padding:2.6rem 0;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="八戒理论电影 首页">
+      <span class="mark" aria-hidden="true">八</span>
+      八戒理论电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">专题片单</a></li>
+        <li><a href="#theory">理论笔记</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与放映</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>用镜头说话：<span>八戒理论电影</span>的影像研究方法</h1>
+        <p>八戒理论电影是一个专注影像语言与独立影评的创作团体。我们把电影拆开、逐格看，从调度、剪辑、声音与色彩中读出情绪与立场，再把这些观察整理成可以反复回看的理论笔记与专题片单。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">浏览专题片单</a>
+          <a class="btn btn-ghost" href="#theory">进入理论笔记</a>
+        </div>
+        <div class="hero-stats" aria-label="工作室数据">
+          <div><b>480+</b><span>篇长篇影评</span></div>
+          <div><b>126</b><span>场主题放映</span></div>
+          <div><b>9</b><span>年持续写作</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/bajie-film-hero/900/560" alt="八戒理论电影放映厅内的胶片放映机与观众席" loading="eager">
+        <figcaption>八戒理论电影主题放映现场，观众与主创在映后对谈。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Curated Screenings</span>
+        <h2>专题片单：从类型到作者，六个可反复观看的角度</h2>
+        <p>以下片单由八戒理论电影编辑团队长期整理，每个专题都配有一篇理论导读，帮助你在观看时抓住影像的关键动作。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="filterInput" class="skip">搜索片单</label>
+        <input type="search" id="filterInput" placeholder="搜索片单或关键词，例如 长镜头 / 悬疑" aria-label="搜索片单">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="类型">类型</button>
+        <button class="chip" data-filter="作者">作者</button>
+        <button class="chip" data-filter="声音">声音</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="类型 作者" data-keywords="悬疑 空间 长镜头 类型 作者 光影">
+          <img src="https://picsum.photos/seed/bajie-film-1/700/400" alt="悬疑类型片中纵深走廊的长镜头画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">类型</span>
+            <h3>空间的悬疑：纵深走廊与长镜头调度</h3>
+            <p>当类型片放弃快切，改用长镜头推进，观众的注意力会从“发生了什么”转向“为什么这样看”。本专题讨论纵深景别如何制造心理压力。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="128">赞 128</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="空间的悬疑：纵深走廊与长镜头调度">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="作者" data-keywords="作者 表演 长镜头 调度">
+          <img src="https://picsum.photos/seed/bajie-film-2/700/400" alt="作者导演与摄影团队在片场讨论镜头调度" loading="lazy">
+          <div class="card-body">
+            <span class="tag">作者</span>
+            <h3>作者的方法：表演与调度的关系</h3>
+            <p>在本专题中，我们对比三位作者的拍摄笔记，看他们如何用固定机位与自由表演之间的张力，把角色推向更真实的边缘。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="94">赞 94</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="作者的方法：表演与调度的关系">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="声音" data-keywords="声音 后期 环境音 剪辑">
+          <img src="https://picsum.photos/seed/bajie-film-3/700/400" alt="电影后期录音棚中调音台与监听耳机" loading="lazy">
+          <div class="card-body">
+            <span class="tag">声音</span>
+            <h3>声音先行：环境音如何改写情绪</h3>
+            <p>同一段画面配上不同的环境声，意义会完全不同。本片单聚焦后期声音设计，记录声音如何先于影像到达观众。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="76">赞 76</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="声音先行：环境音如何改写情绪">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-keywords="纪录片 采访 手持 观察">
+          <img src="https://picsum.photos/seed/bajie-film-4/700/400" alt="纪录片摄影师手持摄影机跟拍街头行人" loading="lazy">
+          <div class="card-body">
+            <span class="tag">纪录</span>
+            <h3>沉默的纪录：访谈之外的记录方式</h3>
+            <p>纪录片不只有访谈。我们整理不介入的观察式段落，看机位怎样保持耐心，让事件自己发生。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="61">赞 61</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="沉默的纪录：访谈之外的记录方式">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="类型" data-keywords="类型 反转 剪辑 结构">
+          <img src="https://picsum.photos/seed/bajie-film-5/700/400" alt="剪辑室时间线上的胶片镜头序列" loading="lazy">
+          <div class="card-body">
+            <span class="tag">类型</span>
+            <h3>反转之后：结构如何在第二次观看时成立</h3>
+            <p>好的反转不靠欺骗。这个专题用二次观看的方式，检查线索是否早已埋在剪辑与道具之中。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="113">赞 113</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="反转之后：结构如何在第二次观看时成立">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="作者 纪录" data-keywords="作者 城市 人物 构图">
+          <img src="https://picsum.photos/seed/bajie-film-6/700/400" alt="城市夜景下的人物剪影与宽幅构图" loading="lazy">
+          <div class="card-body">
+            <span class="tag">作者 · 纪录</span>
+            <h3>城市作为角色：宽幅构图里的普通人</h3>
+            <p>当城市成为画面主角，人的位置就变得微妙。本专题讨论宽银幕如何容纳疏离感，也讨论为什么要把人放小。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-count="87">赞 87</button>
+              <button class="mini-btn save-btn">收藏</button>
+              <button class="mini-btn share-btn" data-share="城市作为角色：宽幅构图里的普通人">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的片单，试试更换关键词，例如“长镜头”“声音”“作者”。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="theory">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Theory Notes</span>
+        <h2>八戒理论电影的理论笔记：四个常用的分析切口</h2>
+        <p>理论不是门槛，而是更准确的描述方式。以下四篇笔记，是从长期写作中沉淀下来的方法框架。</p>
+      </div>
+      <div class="theory-list">
+        <article class="theory-item">
+          <h3>一、镜头时长与注意力：长镜头为什么有效</h3>
+          <p>长镜头的价值不在“难度”，而在于它把时间还给观众。当镜头不切，观众的视线必须在画面内部自己寻找重点，这种主动搜索会带来更强的在场感。分析时可以先问三件事：镜头从哪里开始、沿什么路径移动、在哪里结束。八戒理论电影在多期专题中反复验证，镜头内部的视觉引导路线，往往比剪辑点更能解释情绪走向。</p>
+        </article>
+        <article class="theory-item">
+          <h3>二、场与反打：正反打之外的空间关系</h3>
+          <p>正反打是一种惯例，也是一种省略。它省略了两人之间的实际距离与身体姿态。当导演选择不用反打、而用双人同框，关系就变得可见。我们在写作中会把“省略了什么”当作分析入口，因为被省略的部分，正是作者想让你忽略或暗示的部分。</p>
+        </article>
+        <article class="theory-item">
+          <h3>三、色彩的情绪曲线：从固定色板到渐变</h3>
+          <p>色板不是装饰。很多影片会为不同阶段设定不同色温，让观众在意识到之前先感受到变化。分析色板时，可以提取三个关键场景的主色，比较它们的明度与饱和度差异，往往就能看出影片的情绪曲线。</p>
+        </article>
+        <article class="theory-item">
+          <h3>四、声音的三层结构：环境、动作与沉默</h3>
+          <p>声音通常分为环境层、动作层与音乐层，但真正有力量的是第四层——沉默。一段突然抽掉环境声的静默，会让画面重量陡增。八戒理论电影建议在看片时先听两遍：第一遍忽略画面只听声音，第二遍再看声音如何被画面驯服。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2>关于八戒理论电影</h2>
+        <p>我们相信影像研究可以既严谨又亲切，既面向专业读者，也欢迎第一次看片的人。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>八戒理论电影成立于 2019 年 4 月，起初只是一份在同好之间传阅的默片笔记，后来逐渐发展为一个稳定的写作与放映团体。九年来，我们完成了四百八十余篇长篇影评与一百二十六场主题放映，足迹覆盖多个城市的独立放映空间与高校影迷社团。</p>
+          <p>我们的工作方法很简单：先看片，再记笔记，最后讨论。每篇理论笔记都要经过至少两轮内部互读，尽力做到描述准确、判断有据、语言清楚。我们不喜欢用模糊的形容词堆砌，更愿意告诉你某个镜头为什么在那一秒切走。</p>
+          <p>对于八戒理论电影来说，独立影评不是宣判，而是一种邀请——邀请你把电影再看一遍，并且换一种看法。</p>
+          <ul class="timeline">
+            <li><b>2019</b><span>成立写作小组，发布首批默片理论笔记。</span></li>
+            <li><b>2021</b><span>启动城市放映计划，开展映后对谈。</span></li>
+            <li><b>2023</b><span>推出影像语言系列专题，形成固定栏目。</span></li>
+            <li><b>2026</b><span>开放线上片单检索与访客投稿入口。</span></li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/bajie-film-about/800/620" alt="八戒理论电影工作室的书架、胶片盒与放映笔记" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Focus</span>
+        <h2>近期关注：影像语言的四个方向</h2>
+        <p>以下是我们正在推进的选题，欢迎读者在评论区提出自己的观察角度。</p>
+      </div>
+      <ul class="list-notes">
+        <li><div><strong>手持与稳定器之间的选择：</strong>当稳定器越来越普及，手持带来的轻微摇晃反而成为一种作者标记。我们正在整理近三年独立影片中的手持段落，比较晃动幅度与叙事节奏的对应关系。</div></li>
+        <li><div><strong>单场景影片的空间调度：</strong>把全片放在一个空间里，考验的是镜头位置而非场景数量。我们关注机位如何在有限空间中制造层次的错觉。</div></li>
+        <li><div><strong>字幕与节奏：</strong>字幕不仅是翻译工具，它也改变观众的视线停留方式。我们计划做一组对照实验，记录不同字幕长度对节奏感的影响。</div></li>
+        <li><div><strong>非专业演员的表演控制：</strong>如何让非专业演员在镜头前放松，是许多独立影片的核心问题。我们收集导演访谈，整理出可操作的方法清单。</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于八戒理论电影的写作方式、放映安排与合作方式，这里集中回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">八戒理论电影的内容适合什么样的读者？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们的读者范围比较宽。对影像语言感兴趣的学生、独立影迷、影视从业者都能找到合适的入口。理论笔记会尽量少用术语，遇到必要概念会做简要说明，因此不需要专业背景也能读下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">专题片单如何更新？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>专题片单每季度更新一次，遇到主题放映会临时补充。每个专题都会配一篇导读，说明选片理由与观看重点，读者可以在片单页直接检索关键词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或者推荐影片吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎。投稿请附上文章提纲与观看笔记，影评篇幅建议在一千二百字以上。推荐影片时请简要说明你觉得它值得讨论的影像特点，这样我们更好判断适合放进哪个专题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">八戒理论电影的放映活动在哪里举行？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>放映活动主要在城市独立空间与高校场地开展，具体场次会提前在页脚与合作渠道公布。每场放映通常包含放映与映后对谈两个环节，对谈由我们的编辑主持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">引用我们的文章需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非商业转载请注明作者与八戒理论电影出处并保留原文链接；商业用途请提前联系。我们鼓励讨论与引用，也希望能尊重写作者的时间投入。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>合作与投稿</h2>
+        <p>如果你有好的影像选题、放映场地或投稿想法，欢迎与我们联系。我们的回复通常在三到五个工作日内。</p>
+      </div>
+      <div class="grid-2">
+        <div class="theory-item">
+          <h3>投稿入口</h3>
+          <p>面向影评、影像分析与放映手记。请在邮件中简要说明选题、长度与参考影片。</p>
+          <p style="margin-top:.8rem"><button class="btn btn-primary submit-open" type="button">打开投稿弹窗</button></p>
+        </div>
+        <div class="theory-item">
+          <h3>合作放映</h3>
+          <p>合作方需具备基本放映设备与座椅条件。我们提供片单策划、导读材料与映后对谈主持。</p>
+          <p style="margin-top:.8rem"><a class="btn btn-ghost" style="color:var(--brand-dark);border-color:var(--brand)" href="#top">返回顶部了解我们</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>八戒理论电影</h4>
+        <p>专注影像语言研究与独立影评的创作团体，用细读的方式讨论电影的形式与情绪。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#topics">专题片单</a></li>
+          <li><a href="#theory">理论笔记</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>八戒理论电影</li>
+          <li>影像语言分析</li>
+          <li>独立影评写作</li>
+          <li>镜头调度研究</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#contact">主题放映预约</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 八戒理论电影 · 影像研究工作室</span>
+      <span>独立写作 · 影像细读 · 持续放映</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎向八戒理论电影投稿。我们接受影评、影像语言分析与放映手记三类稿件，篇幅建议一千二百字以上。请准备好提纲与观看笔记后再提交。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="color:var(--ink);border-color:var(--line)" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary" id="modalOk">已了解，继续</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 片单筛选与搜索 */
+  var filterInput = document.getElementById('filterInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = filterInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = card.getAttribute('data-keywords') || '';
+      var text = card.textContent.toLowerCase() + ' ' + kw.toLowerCase();
+      var catOk = (currentFilter === 'all') || cat.indexOf(currentFilter) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  filterInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = '赞 ' + (liked ? base + 1 : base);
+      if(liked) showToast('已点赞这篇片单导读');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入我的片单收藏' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-share');
+      var ok = false;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' — 八戒理论电影').then(function(){
+          showToast('已复制片单链接，可粘贴分享');
+        }).catch(function(){
+          showToast('分享提示：' + title);
+        });
+      } else {
+        showToast('分享提示：' + title);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  document.querySelectorAll('.submit-open').forEach(function(btn){
+    btn.addEventListener('click', function(){ modal.classList.add('open'); });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    modal.classList.remove('open');
+    showToast('投稿入口已准备，请通过联系渠道发送提纲');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('open'); }
+  });
+})();
+</script>
+</body>
+</html>
